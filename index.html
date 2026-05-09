@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ssAI - Self-Study Portal</title>
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --bg: #f8fafc;
+            --text: #1e293b;
+        }
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+        .logo-area {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        h1 {
+            font-size: 1.5rem;
+            margin: 10px 0;
+            font-weight: 800;
+        }
+        p {
+            color: #64748b;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 2rem;
+        }
+        .btn-launch {
+            display: block;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            padding: 16px;
+            border-radius: 16px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+        }
+        .btn-launch:active {
+            transform: scale(0.98);
+            background: var(--primary-dark);
+        }
+        .status-badge {
+            margin-top: 2rem;
+            display: inline-flex;
+            align-items: center;
+            font-size: 0.8rem;
+            color: #10b981;
+            background: #ecfdf5;
+            padding: 4px 12px;
+            border-radius: 100px;
+        }
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: #10b981;
+            border-radius: 50%;
+            margin-right: 6px;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(0.95); opacity: 0.7; }
+            50% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(0.95); opacity: 0.7; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-area">📖</div>
+        <h1>self-study AI</h1>
+        <p>あなた専用の自習用AIエンジン。<br>画像解析、個性学習、問題作成を<br>スマホから実行します。</p>
+        
+        <!-- 動的サイト（Web Service）公開後に発行されるURLをここに入れる -->
+        <a href="https://onrender.com" class="btn-launch" id="launchBtn">
+            AIサーバーを起動
+        </a>
+
+        <div class="status-badge">
+            <span class="status-dot"></span>
+            Static Portal Online
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('launchBtn').onclick = function() {
+            this.innerHTML = "起動中...";
+            this.style.opacity = "0.7";
+        };
+    </script>
+</body>
+</html>
